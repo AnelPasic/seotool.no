@@ -3,14 +3,20 @@
     "name": "SeoTool",
     "homeHref": "/"
   },
+  "logoLight": "/images/branding/Logo1x1-Seo.svg",
   "skipLabel": "Hopp til innhold",
   "navigationLabel": "Hovedmeny",
   "mobileNavigationLabel": "Mobilmeny",
   "openMenuLabel": "Åpne meny",
   "closeMenuLabel": "Lukk meny",
+  "headerOptions": {
+    "sticky": true,
+    "showLanguageSwitch": false,
+    "showSearch": true,
+    "showCta": true
+  },
   "navigation": [
     {
-      "kind": "dropdown",
       "id": "produktet",
       "label": "Produktet",
       "href": "/seo/",
@@ -31,25 +37,30 @@
           "href": "/slik-fungerer-det/",
           "description": "Fra data til neste beste tiltak"
         }
-      ]
+      ],
+      "kind": "dropdown"
     },
     {
-      "kind": "link",
       "id": "innsikt",
       "label": "Innsikt",
-      "href": "/innsikt/"
+      "href": "/innsikt/",
+      "kind": "link"
     },
     {
-      "kind": "link",
       "id": "gratis-analyse",
       "label": "SEO-vurdering",
-      "href": "/gratis-analyse/"
+      "href": "/gratis-analyse/",
+      "kind": "link"
     }
   ],
   "primaryCta": {
     "label": "Logg inn",
     "href": "https://app.seotool.no",
     "variant": "primary"
+  },
+  "search": {
+    "label": "Søk på nettstedet",
+    "mode": "pagefind"
   },
   "utilityLinks": [],
   "languages": [
@@ -59,16 +70,5 @@
       "href": "/",
       "current": true
     }
-  ],
-  "search": {
-    "label": "Søk på nettstedet",
-    "mode": "pagefind"
-  },
-  "headerOptions": {
-    "sticky": true,
-    "showLanguageSwitch": false,
-    "showSearch": true,
-    "showCta": true
-  },
-  "logoLight": "/images/branding/seotool-brand.webp"
+  ]
 }
